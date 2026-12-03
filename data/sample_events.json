@@ -1,0 +1,52 @@
+[
+    {
+        "event_id": "EVT001",
+        "customer_id": "C101",
+        "event_type": "PAYMENT_PENDING",
+        "occurred_at": "2026-12-03T09:00:00Z",
+        "source_system": "PAYMENT_LEDGER",
+        "verified": true,
+        "transaction_id": "TXN101",
+        "amount": 2500
+    },
+    {
+        "event_id": "EVT002",
+        "customer_id": "C102",
+        "event_type": "PAYMENT_RECEIVED",
+        "occurred_at": "2026-12-03T09:15:00Z",
+        "source_system": "PAYMENT_LEDGER",
+        "verified": true,
+        "transaction_id": "TXN102",
+        "amount": 5000
+    },
+    {
+        "event_id": "EVT003",
+        "customer_id": "C103",
+        "event_type": "FEE_WAIVER_AUTHORIZED",
+        "occurred_at": "2026-12-03T09:30:00Z",
+        "source_system": "POLICY_LEDGER",
+        "verified": true,
+        "transaction_id": "TXN103",
+        "amount": 300
+    },
+    {
+        "event_id": "EVT004",
+        "customer_id": "C104",
+        "event_type": "ACCOUNT_CLOSED",
+        "occurred_at": "2026-12-03T09:45:00Z",
+        "source_system": "ACCOUNT_LEDGER",
+        "verified": true,
+        "transaction_id": null,
+        "amount": null
+    },
+    {
+        "event_id": "EVT005",
+        "customer_id": "C105",
+        "event_type": "PAYMENT_PENDING",
+        "occurred_at": "2026-12-03T10:00:00Z",
+        "source_system": "PAYMENT_LEDGER",
+        "verified": true,
+        "transaction_id": "TXN105",
+        "amount": 1200
+    }
+]

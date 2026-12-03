@@ -1,0 +1,27 @@
+[
+    {
+        "conversation_id": "CALL001",
+        "customer_id": "C101",
+        "transcript": "Your payment has been received."
+    },
+    {
+        "conversation_id": "CALL002",
+        "customer_id": "C102",
+        "transcript": "Your payment is successfully received."
+    },
+    {
+        "conversation_id": "CALL003",
+        "customer_id": "C103",
+        "transcript": "Your late fee has been waived."
+    },
+    {
+        "conversation_id": "CALL004",
+        "customer_id": "C104",
+        "transcript": "Your account is currently active."
+    },
+    {
+        "conversation_id": "CALL005",
+        "customer_id": "C105",
+        "transcript": "Your payment is still pending."
+    }
+]
